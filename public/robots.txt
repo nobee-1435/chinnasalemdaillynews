@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://chinnasalemdailynews.cloud/sitemap.xml
+Sitemap: https://chinnasalemdailynews.cloud/news-sitemap.xml
